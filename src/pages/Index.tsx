@@ -222,11 +222,20 @@ const Index = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-12"
         >
+          {/* Football Icon at Top Center */}
+          <div className="flex justify-center mb-6">
+            <img 
+              src="/qfootball.ico" 
+              alt="Football Icon" 
+              className="w-16 h-16 object-contain animate-bounce"
+              style={{ filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.3))' }}
+            />
+          </div>
           <h1 className="text-6xl font-bold mb-4 text-gradient animate-float">
-            Football Match Predictor
+            Advanced Quantum Computing for Premier League Predictions
           </h1>
           <p className="text-xl text-muted-foreground">
-            AI-Powered Match Outcome Predictions
+            Advanced Quantum Computing for Premier League Predictions
           </p>
         </motion.div>
 
